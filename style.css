@@ -1,0 +1,127 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.nav-links a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: gray;
+}
+
+.user {
+    background: #e6f2ff;
+    padding: 6px 12px;
+    border-radius: 10px;
+    color: #007bff;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 90vh;
+    padding: 20px;
+}
+
+/* Left */
+.left {
+    width: 45%;
+}
+
+.left h1 {
+    font-size: 40px;
+}
+
+.left span {
+    color: #007bff;
+}
+
+.left p {
+    color: gray;
+}
+
+button {
+    padding: 12px 25px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Right */
+.right img {
+    width: 350px;
+}
+
+.right {
+    width: 45%;
+    text-align: center;
+}
+
+/* ========================= */
+/* 📱 TABLET VIEW */
+/* ========================= */
+@media (max-width: 768px) {
+
+    .left h1 {
+        font-size: 28px;
+    }
+
+    .right img {
+        width: 250px;
+    }
+
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+}
+
+/* ========================= */
+/* 📱 MOBILE VIEW */
+/* ========================= */
+@media (max-width: 480px) {
+
+    /* Hide nav links */
+    .nav-links {
+        display: none;
+    }
+
+    /* Stack layout */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .left h1 {
+        font-size: 24px;
+    }
+
+    .right img {
+        width: 220px;
+        margin-top: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
